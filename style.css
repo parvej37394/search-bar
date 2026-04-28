@@ -1,33 +1,104 @@
-*{
+/* বেসিক রিসেট */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor:pointer;
 }
 
-.container{
-    width: 100%;
-    height: 100vh;
+body {
+    background-color: #f4f7f6; /* ক্ল্যাসিক লাইট গ্রে ব্যাকগ্রাউন্ড */
     display: flex;
-    flex-direction: column;
-    align-items: center;
     justify-content: center;
-    background-color: aqua;
+    align-items: center;
+    height: 100vh;
 }
 
-h1{
-    font-size: 2.1rem;
-    color: rgb(0, 0, 0);
-    margin-bottom: 2rem;
-    
+.container {
+    text-align: center;
 }
 
-form{
-    position: relative;
-    width: 3.75rem;
-    height: 3.75rem;
-    background-color: aliceblue;
-    border-radius: 999px;
-    padding: 0.75;
-    margin: 0.5rem;
-    transition: ;
+h1 {
+    color: #2c3e50; /* গাঢ় ক্ল্যাসিক ব্লু-গ্রে */
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* সার্চ ফর্মের ক্ল্যাসিক ডিজাইন */
+.search_form {
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 5px 15px;
+    border: 2px solid #3498db; /* ক্ল্যাসিক ব্লু বর্ডার */
+    border-radius: 40px; /* শার্প ক্ল্যাসিক কর্নার */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+.serach_form:hover {
+    border-color: #1e9bee; /* হোভার করলে বর্ডার কালার পরিবর্তন */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.search_form {
+    /* আগের কোডের সাথে এটি যোগ করুন */
+    box-shadow: 0 2px 5px 0 rgba(60, 64, 67, 0.16), 0 2px 6px 2px rgba(60, 64, 67, 0.08);
+    border: 1px solid #dfe1e5;
+}
+
+.search_form:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: rgba(223, 225, 229, 0);
+}
+
+/* ফোকাস করলে বর্ডার কালার পরিবর্তন হবে */
+.search_form:focus-within {
+    border-color: #2980b9;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+}
+
+/* ইনপুট ফিল্ড */
+.input_search {
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 300px;
+    font-size: 16px;
+    color: #333;
+}
+
+.input_search::placeholder {
+    color: #95a5a6; /* ক্ল্যাসিক মিউটেড গ্রে */
+}
+
+/* আইকন সেকশন */
+.search_btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-left: 1px solid #ddd; /* ডিভাইডার লাইন */
+    padding-left: 12px;
+}
+
+.search_btn i {
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+/* আইকনগুলোর ক্ল্যাসিক কালার */
+.search-icon {
+    color: #3498db; /* Blue */
+}
+
+.search-icon:hover {
+    color: #1a5276;
+}
+
+.search-close {
+    color: #e74c3c; /* ক্ল্যাসিক রেড */
+}
+
+.search-close:hover {
+    color: #c0392b;
 }
